@@ -1,3 +1,4 @@
+
 {
   "name": "smart-restaurant",
   "private": true,
@@ -9,6 +10,7 @@
     "preview": "vite preview"
   },
   "dependencies": {
+    "@supabase/supabase-js": "^2.57.0",
     "@vitejs/plugin-react": "latest",
     "vite": "latest",
     "react": "latest",
